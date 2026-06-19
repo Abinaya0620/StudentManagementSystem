@@ -1,0 +1,11 @@
+C:\Users\Abinaya Kannan\StudebtManagementSystem\SMS.Core\bin\Debug\net10.0\SMS.Core.deps.json
+C:\Users\Abinaya Kannan\StudebtManagementSystem\SMS.Core\bin\Debug\net10.0\SMS.Core.dll
+C:\Users\Abinaya Kannan\StudebtManagementSystem\SMS.Core\bin\Debug\net10.0\SMS.Core.pdb
+C:\Users\Abinaya Kannan\StudebtManagementSystem\SMS.Core\obj\Debug\net10.0\SMS.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Abinaya Kannan\StudebtManagementSystem\SMS.Core\obj\Debug\net10.0\SMS.Core.AssemblyInfoInputs.cache
+C:\Users\Abinaya Kannan\StudebtManagementSystem\SMS.Core\obj\Debug\net10.0\SMS.Core.AssemblyInfo.cs
+C:\Users\Abinaya Kannan\StudebtManagementSystem\SMS.Core\obj\Debug\net10.0\SMS.Core.csproj.CoreCompileInputs.cache
+C:\Users\Abinaya Kannan\StudebtManagementSystem\SMS.Core\obj\Debug\net10.0\SMS.Core.dll
+C:\Users\Abinaya Kannan\StudebtManagementSystem\SMS.Core\obj\Debug\net10.0\refint\SMS.Core.dll
+C:\Users\Abinaya Kannan\StudebtManagementSystem\SMS.Core\obj\Debug\net10.0\SMS.Core.pdb
+C:\Users\Abinaya Kannan\StudebtManagementSystem\SMS.Core\obj\Debug\net10.0\ref\SMS.Core.dll

@@ -1,0 +1,14 @@
+[
+  {
+    "Id": 1,
+    "Name": "Aaru",
+    "Grade": "A",
+    "ExternalData": "placeat quia et porro iste"
+  },
+  {
+    "Id": 3,
+    "Name": "Dia",
+    "Grade": "c",
+    "ExternalData": "quas fugiat ut perspiciatis vero provident"
+  }
+]

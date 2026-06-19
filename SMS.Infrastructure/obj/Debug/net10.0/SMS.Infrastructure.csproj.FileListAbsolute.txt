@@ -1,0 +1,15 @@
+C:\Users\Abinaya Kannan\StudebtManagementSystem\SMS.Infrastructure\bin\Debug\net10.0\SMS.Infrastructure.deps.json
+C:\Users\Abinaya Kannan\StudebtManagementSystem\SMS.Infrastructure\bin\Debug\net10.0\SMS.Infrastructure.dll
+C:\Users\Abinaya Kannan\StudebtManagementSystem\SMS.Infrastructure\bin\Debug\net10.0\SMS.Infrastructure.pdb
+C:\Users\Abinaya Kannan\StudebtManagementSystem\SMS.Infrastructure\bin\Debug\net10.0\SMS.Core.dll
+C:\Users\Abinaya Kannan\StudebtManagementSystem\SMS.Infrastructure\bin\Debug\net10.0\SMS.Core.pdb
+C:\Users\Abinaya Kannan\StudebtManagementSystem\SMS.Infrastructure\obj\Debug\net10.0\SMS.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Abinaya Kannan\StudebtManagementSystem\SMS.Infrastructure\obj\Debug\net10.0\SMS.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Abinaya Kannan\StudebtManagementSystem\SMS.Infrastructure\obj\Debug\net10.0\SMS.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Abinaya Kannan\StudebtManagementSystem\SMS.Infrastructure\obj\Debug\net10.0\SMS.Infrastructure.AssemblyInfo.cs
+C:\Users\Abinaya Kannan\StudebtManagementSystem\SMS.Infrastructure\obj\Debug\net10.0\SMS.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Abinaya Kannan\StudebtManagementSystem\SMS.Infrastructure\obj\Debug\net10.0\SMS.Infr.1FC43FD4.Up2Date
+C:\Users\Abinaya Kannan\StudebtManagementSystem\SMS.Infrastructure\obj\Debug\net10.0\SMS.Infrastructure.dll
+C:\Users\Abinaya Kannan\StudebtManagementSystem\SMS.Infrastructure\obj\Debug\net10.0\refint\SMS.Infrastructure.dll
+C:\Users\Abinaya Kannan\StudebtManagementSystem\SMS.Infrastructure\obj\Debug\net10.0\SMS.Infrastructure.pdb
+C:\Users\Abinaya Kannan\StudebtManagementSystem\SMS.Infrastructure\obj\Debug\net10.0\ref\SMS.Infrastructure.dll
